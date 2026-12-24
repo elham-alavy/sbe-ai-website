@@ -25,23 +25,26 @@ a:focus-visible { outline: 3px solid #b77621; outline-offset: 4px; }
 .skip-link { position: absolute; top: -5rem; left: 1rem; z-index: 4; padding: .75rem 1rem; background: white; }
 .skip-link:focus { top: 1rem; }
 .masthead {
-  background: radial-gradient(ellipse at 78% 0%, #344453 0%, transparent 58%), linear-gradient(180deg, var(--header), var(--header-deep));
+  background-color: #122b43;
+  background-image: linear-gradient(90deg, rgba(6, 21, 38, .76) 0%, rgba(7, 24, 43, .50) 60%, rgba(7, 24, 43, .24) 100%), linear-gradient(180deg, rgba(4, 17, 34, .32), rgba(4, 17, 34, .28)), url("urban-intelligence.webp");
+  background-size: cover;
+  background-position: center, center, center 68%;
   color: #f5f7fa;
   border-bottom: 1px solid #17212a;
 }
-.masthead-inner { padding-block: 1.25rem 2.6rem; }
-.masthead-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem 1.5rem; margin-bottom: 2.35rem; }
+.masthead-inner { width: min(64rem, calc(100% - 3rem)); padding-block: 1.5rem 4.2rem; min-height: 32rem; display: flex; flex-direction: column; justify-content: center; }
+.masthead-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem 1.5rem; margin-bottom: 3rem; }
 .studio-mark { color: #f5f7fa; font-size: .78rem; letter-spacing: .145em; font-weight: 650; text-decoration: none; }
 .studio-mark span { color: #a8c6d5; }
-.github-link { color: #f5f7fa; text-decoration: none; padding: .35rem .7rem; border: 1px solid #76828c; border-radius: 3px; font-size: .8rem; transition: background .2s; }
+.github-link { color: #f5f7fa; text-decoration: none; padding: .35rem .7rem; border: 1px solid #a5b7c7; border-radius: 3px; font-size: .8rem; transition: background .2s; background: rgba(8, 26, 44, .4); }
 .masthead a:hover { color: white; }
 .github-link:hover { background: #435360; }
 .github-link span { margin-left: .3rem; }
-.kicker { color: #c5d1db; font-size: .84rem; margin: 0 0 .8rem; }
-h1 { font-size: clamp(2.05rem, 4.4vw, 2.85rem); line-height: 1.16; letter-spacing: -.035em; margin: 0 0 1.3rem; font-weight: 700; text-wrap: balance; }
-.byline { margin: 0 0 .25rem; color: #e3e9ee; font-size: 1.05rem; }
+.kicker { color: #e0e9ef; font-size: .97rem; margin: 0 0 1rem; }
+h1 { max-width: 58rem; font-size: clamp(2.4rem, 4.9vw, 4.25rem); line-height: 1.12; letter-spacing: -.035em; margin: 0 0 1.5rem; font-weight: 700; text-wrap: balance; text-shadow: 0 2px 18px rgba(0, 12, 25, .35); }
+.byline { margin: 0 0 .35rem; color: #f5f7fa; font-size: clamp(1.15rem, 2vw, 1.5rem); }
 .byline strong { font-weight: 600; }
-.masthead-meta { font-size: .85rem; color: #c5d1db; margin: 0; }
+.masthead-meta { font-size: 1rem; color: #e0e9ef; margin: 0; }
 .masthead-meta span { padding-inline: .15em; }
 .section-nav { background: #eceeef; border-bottom: 1px solid var(--rule); }
 .nav-inner { display: flex; flex-wrap: wrap; gap: .1rem 1.45rem; }
@@ -70,7 +73,7 @@ footer { border-top: 1px solid var(--rule); background: #eceeef; color: var(--mu
 .footer-inner strong { color: var(--ink); }
 @media (max-width: 38rem) {
   .container { width: calc(100% - 2rem); }
-  .masthead-inner { padding-bottom: 2rem; }
+  .masthead-inner { width: calc(100% - 2rem); padding-block: 1.25rem 2.5rem; min-height: 0; }
   .masthead-top { margin-bottom: 1.6rem; }
   .nav-inner { gap: 0 1rem; }
   .section-nav a { padding-block: .5rem; }
