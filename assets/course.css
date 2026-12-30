@@ -58,6 +58,7 @@ section > p:last-child, article > p:last-child { margin-bottom: 0; }
 .course-details { display: grid; grid-template-columns: 8rem 1fr; gap: .5rem 1rem; margin: 0; }
 .course-details dt { font-weight: bold; color: var(--ink); }
 .course-details dd { margin: 0; }
+.schedule-quote { margin: 0 0 1rem; color: var(--studio); font-style: italic; text-wrap: balance; }
 .schedule { width: 100%; border-collapse: collapse; text-align: left; font-size: 1rem; line-height: 1.5; }
 .schedule caption { text-align: left; padding: 0 0 1rem; color: var(--muted); font-style: italic; }
 .schedule th, .schedule td { padding: .88rem 1rem; vertical-align: top; border-bottom: 1px solid var(--rule); }
@@ -77,12 +78,14 @@ section > p:last-child, article > p:last-child { margin-bottom: 0; }
 .schedule tr[id]:is(:hover, :focus-within) th { color: #173f60; box-shadow: inset 3px 0 var(--link); }
 .schedule .studio tr[id]:is(:hover, :focus-within) { background-color: #daefe9; }
 .schedule .studio tr:is(:hover, :focus-within) th[scope="row"] { color: #104a43; box-shadow: inset 3px 0 var(--studio); }
-.labs, .reading, .certificate { margin: .65rem 0 0; font-size: .96rem; }
+.labs, .reading, .certificate, .guest-lecture { margin: .65rem 0 0; font-size: .96rem; }
 .labs { padding: 0; list-style: none; }
 .labs li + li, .reading p + p { margin-top: .25rem; }
 .labs span, .schedule b { font: 600 .87rem/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif; }
 .labs span { white-space: nowrap; color: var(--studio); }
 .schedule b { display: block; color: var(--group); margin-bottom: .1rem; }
+.guest-lecture { color: var(--muted); }
+.guest-lecture b { display: inline; }
 .reading p { margin: 0; }
 .schedule a { text-decoration-thickness: 1px; }
 .schedule a:hover { text-decoration-thickness: 2px; }

@@ -35,9 +35,11 @@
   <main id="main" class="container">
     <section id="overview" aria-labelledby="overview-title">
       <h2 id="overview-title">Introduction</h2>
-      <p>How can we identify neighborhoods most vulnerable to extreme heat? Where should limited resources go first? Can AI help us make better decisions about buildings and cities?</p>
-      <p>In this studio, you’ll learn to turn sustainability questions into data-driven investigations. Using Python, spatial analysis, machine learning and generative AI, you’ll explore real-world challenges across buildings, campuses and communities.</p>
-      <p>You’ll investigate how AI agents use tools, how digital twins connect physical environments with data, and how to recognize when models and visualizations can mislead.</p>
+      <p>How does energy use vary across buildings? Where do energy bills take the largest share of household income? Which neighborhoods are most vulnerable to extreme heat, and which homes are most exposed to wildfire? Where should limited resources go first?</p>
+      <p>In this studio, you’ll explore how data and AI can guide decisions about buildings, campuses and cities. You’ll use Python, spatial analysis, machine learning and generative AI to study indoor comfort, access to essential services and other sustainability challenges.</p>
+      <p>What changes when an AI-assisted product becomes more autonomous? A proactive AI agent could warn facilities staff that a classroom is likely to overheat before the next lecture. A physical AI system could start cooling the room on its own and use sensor readings to check the result.</p>
+      <p>In this course, you’ll explore what that shift means for <strong>privacy and cybersecurity</strong>. As you trace how sensor readings update a building’s digital twin, you’ll examine what they could reveal about people’s routines. You’ll also decide what an AI agent should have permission to do and when it should ask for human approval.</p>
+      <p><strong>Responsible AI is woven throughout the course.</strong> You’ll learn to spot misleading charts and model predictions. You’ll also ask whose experiences the data capture, how algorithms affect different communities and who’s accountable for decisions.</p>
       <p>Through hands-on labs and a Sustainability Data Hackathon, you’ll develop and communicate evidence-based recommendations for a problem you care about.</p>
       <blockquote class="course-thought">Design sets the prompt. Operation reveals the answer.</blockquote>
     </section>
@@ -55,11 +57,12 @@
       </dl>
     </section>
     <section id="schedule" aria-labelledby="schedule-title">
+      <blockquote class="schedule-quote">In God we trust. All others must bring data.</blockquote>
       <h2 id="schedule-title">Schedule</h2>
       <table class="schedule" aria-labelledby="schedule-title">
         <caption>Spring 2027 · Dates show when each topic starts. The schedule may change.</caption>
         <thead>
-          <tr><th scope="col">Week</th><th scope="col">Date</th><th scope="col">Topic, labs &amp; readings</th></tr>
+          <tr><th scope="col">Week</th><th scope="col">Date</th><th scope="col">Topic, labs, readings &amp; guest lectures</th></tr>
         </thead>
         <tbody>
           <tr id="week-0">
@@ -67,7 +70,7 @@
             <td class="date"><time datetime="2027-01-14">Thu Jan 14</time></td>
             <td>
               <strong>Data, AI &amp; Digital Twins in the Built Environment</strong>
-              Follow a classroom sensor reading from the room to a digital twin. Set up GitHub and Google Colab.
+              Trace a classroom sensor reading to a digital twin. Explore data ethics, privacy and responsible AI by deciding what you have permission to share. Set up GitHub and Google Colab.
               <ul class="labs">
                 <li><span>SBE AI Studio</span> – Pip’s First Day in Colab</li>
               </ul>
@@ -84,7 +87,7 @@
             <td class="date"><time datetime="2027-01-21">Thu Jan 21</time></td>
             <td>
               <strong>Computational Thinking &amp; Python Fundamentals</strong>
-              Write a Python function that handles a missing building score without counting it as zero.
+              Break a problem into steps and translate them into Python. Use variables, conditions, loops and functions to check building energy scores without treating missing values as zero.
               <ul class="labs">
                 <li><span>SBE AI Studio</span> – Seattle Building Energy Scores in Python</li>
               </ul>
@@ -93,46 +96,52 @@
                 <p>Jeannette M. Wing, <a href="https://www.cs.cmu.edu/~15110-s13/Wing06-ct.pdf">Computational Thinking</a>.</p>
                 <p>Ali Almossawi, <a href="https://bookofbadchoices.com/index.html#page/10">Bad Choices</a> (preface only).</p>
               </div>
+              <p class="guest-lecture"><b>Guest lecture:</b> To be announced</p>
             </td>
           </tr>
           <tr id="week-2">
             <th scope="row">Week 2</th>
             <td class="date"><time datetime="2027-01-28">Thu Jan 28</time></td>
             <td>
-              <strong>Working with Real-World Data</strong>
-              Decide which records to fix, flag or keep. Check how missing scores affect a comparison.
+              <strong>Data Quality, Measurement &amp; Preparation</strong>
+              Define what you want to measure and check records against field observations (ground truth). Decide what to fix, flag or keep, then check how missing data affect your conclusions.
               <ul class="labs">
                 <li><span>SBE AI Studio</span> – Auditing 100 Seattle Energy Records</li>
                 <li><span>SBE AI Studio</span> – What Counts as a Building in NYC? <em>(optional)</em></li>
               </ul>
               <div class="reading">
                 <b>Required reading</b>
+                <p>Giorgia Lupi and Stefanie Posavec, <a href="https://www.dear-data.com/week-24-a-week-of-doors">Dear Data: A Week of Doors &amp; Spaces</a> (5–10 min). How many doors did you walk through today? Compare the two postcards. What did each designer count?</p>
                 <p>Seattle cleaning notes, sections 1–2: what the data measure and how to check quality. Source: <a href="https://data.seattle.gov/d/teqw-tu6e">Seattle building energy records</a>.</p>
               </div>
+              <p class="guest-lecture"><b>Guest lecture:</b> To be announced</p>
             </td>
           </tr>
           <tr id="week-3">
             <th scope="row">Week 3</th>
             <td class="date"><time datetime="2027-02-04">Thu Feb 4</time></td>
             <td>
-              <strong>Spatial Data &amp; GIS Fundamentals</strong>
-              Use locations and distances to find the nearest hospital, even when it lies across a county line.
+              <strong>Spatial Thinking: When Location Matters</strong>
+              Explore how location, distance and boundaries shape our understanding of data. Use spatial analysis to examine access to essential services and discover how changing geographic boundaries can change our conclusions.
               <ul class="labs">
                 <li><span>SBE AI Studio</span> – Hospital Access in Pennsylvania</li>
                 <li><span>SBE AI Studio</span> – Seven Bus Stops, Different Boundaries</li>
               </ul>
               <div class="reading">
                 <b>Required reading</b>
-                <p>Tucson field observations: compare surface and air temperatures at the first two stops. Source: <a href="https://assets.tucsonaz.gov/share/bcc/40222.pdf#page=2">Sun Tran’s Heat Resiliency Pilot Project</a> (p. 2).</p>
+                <p>MIT News, <a href="https://news.mit.edu/2023/open-source-tool-mapping-sidewalks-0315">Where the Sidewalk Ends</a> (5 min). See how researchers paired aerial photos with existing maps to train a computer vision model to spot sidewalks and crosswalks.</p>
+                <p>Martin Bangratz, <a href="https://martincantcode.github.io/15-minutes/#city=cologne&amp;lat=50.94129&amp;lng=6.95677&amp;min=15&amp;spd=1.4&amp;st=0&amp;sl=0&amp;ms=0&amp;z=14">15 Minutes. For Whom?</a> (interactive map, 10 min). Keep the Cologne starting point and the 15-minute limit. Compare the station counts at 1.4 and 0.8 m/s. At 0.8 m/s, select “Avoid stairs” and check again. Why does the count change even though the stations stay put?</p>
+                <p>MIT Senseable City Lab, <a href="https://senseable.mit.edu/cooling-path/">Cooling Path</a> (5 min). Compare the shortest and shadiest routes near a Dubai metro station. Would you walk farther for more shade?</p>
               </div>
+              <p class="guest-lecture"><b>Guest lecture:</b> To be announced</p>
             </td>
           </tr>
           <tr id="week-4">
             <th scope="row">Week 4</th>
             <td class="date"><time datetime="2027-02-11">Thu Feb 11</time></td>
             <td>
-              <strong>Data, Algorithms &amp; Public Decisions</strong>
-              Examine who a decision rule might overlook and how much uncertainty an estimate carries.
+              <strong>Algorithmic Fairness, Uncertainty &amp; Public Decisions</strong>
+              Compare error rates across groups to examine bias and accountability in public decisions. Read Census income estimates alongside their margins of error.
               <ul class="labs">
                 <li><span>SBE AI Studio</span> – Comparing Income Estimates in Pennsylvania</li>
               </ul>
@@ -140,6 +149,12 @@
                 <b>Required reading</b>
                 <p>Reporting estimates together: read the income estimates for Adams, Allegheny and Armstrong counties. Source: <a href="https://api.census.gov/data/2022/acs/acs5/groups/B19013.html">Census ACS table B19013 definitions</a>.</p>
               </div>
+              <div class="reading">
+                <b>Optional videos · U.S. Census Bureau</b>
+                <p><a href="https://www.census.gov/data/academy/webinars/2023/data-census-gov-for-beginners-how-to-get-started.html">data.census.gov for Beginners: How to Get Started</a> (webinar)</p>
+                <p><a href="https://www.census.gov/library/video/2026/adrm/how-to-download-tables-in-data-census-gov.html">How to Download Tables in data.census.gov</a> (tutorial)</p>
+              </div>
+              <p class="guest-lecture"><b>Guest lecture:</b> To be announced</p>
             </td>
           </tr>
         </tbody>
@@ -149,8 +164,8 @@
             <th scope="row">Week 5</th>
             <td class="date"><time datetime="2027-02-18">Thu Feb 18</time></td>
             <td>
-              <strong>From Data to Interactive Products</strong>
-              Join records, check what the join leaves out and choose a map or chart that fits the question.
+              <strong>Data Visualization &amp; Interactive Products</strong>
+              Explore distributions and compare groups using histograms, boxplots and scatterplots. Learn how to choose appropriate visualizations and create interactive maps and dashboards in Python.
               <ul class="labs">
                 <li><span>SBE AI Studio</span> – NYC Short-Term Rental Dashboard</li>
                 <li><span>SBE AI Studio</span> – Mapping Energy Burden in North Carolina</li>
@@ -159,30 +174,34 @@
                 <b>Required reading</b>
                 <p>Urban Institute, <cite>Do No Harm Guide</cite>: <a href="https://www.urban.org/sites/default/files/publication/104296/do-no-harm-guide.pdf#page=11">The Data Behind the Viz</a> (pp. 11–12) and <a href="https://www.urban.org/sites/default/files/publication/104296/do-no-harm-guide.pdf#page=25">Embracing Context and Complexity</a> (p. 25).</p>
               </div>
+              <p class="guest-lecture"><b>Guest lecture:</b> To be announced</p>
             </td>
           </tr>
           <tr id="week-6">
             <th scope="row">Week 6</th>
             <td class="date"><time datetime="2027-02-25">Thu Feb 25</time></td>
             <td>
-              <strong>Machine Learning, Model Evaluation &amp; Trust</strong>
-              Compare a model with a simple baseline. Look for groups where the model makes more mistakes.
+              <strong>Machine Learning, Model Evaluation &amp; Responsible AI</strong>
+              Train a model, compare it with a baseline and check whether it makes more errors for some groups. Verify AI-generated answers and decide when human review is needed.
               <ul class="labs">
                 <li><span>SBE AI Studio</span> – Predicting How Warm People Feel</li>
                 <li><span>SBE AI Studio</span> – Campus Walking Routes with OSMnx <em>(optional)</em></li>
               </ul>
               <div class="reading">
                 <b>Required reading</b>
+                <p>R2D3, <a href="https://r2d3.us/visual-intro-to-machine-learning-part-1/">Part I: A Visual Introduction to Machine Learning</a> (interactive). Explore classification by following a decision tree as it predicts whether a home is in New York or San Francisco.</p>
+                <p>R2D3, <a href="https://r2d3.us/visual-intro-to-machine-learning-part-2/">Part II: Model Tuning and the Bias–Variance Tradeoff</a> (interactive). Compare simple and complex trees on new homes to spot underfitting and overfitting.</p>
                 <p>Ben Recht, <a href="https://www.argmin.net/p/the-quantification-trap">The Quantification Trap</a>. What does a single performance measure leave out?</p>
               </div>
+              <p class="guest-lecture"><b>Guest lecture:</b> To be announced</p>
             </td>
           </tr>
           <tr id="week-7">
             <th scope="row">Week 7</th>
             <td class="date"><time datetime="2027-03-04">Thu Mar 4</time></td>
             <td>
-              <strong>AI Agents: Architecture, Tools &amp; Applications</strong>
-              Trace how an agent chooses a tool, checks the result and asks for permission before acting.
+              <strong>AI Agents, Tools &amp; Human Oversight</strong>
+              Explore how agents use language models, memory and retrieval-augmented generation (RAG). Trace a tool call through the Model Context Protocol (MCP). Compare local and cloud deployment, check permissions and decide which actions need human approval.
               <ul class="labs">
                 <li><span>SBE AI Studio</span> – An AI Agent for NYC Rental Registrations</li>
                 <li><span>SBE AI Studio</span> – Editing a Visualization with AI <em>(optional browser lab by Sam Pottinger)</em></li>
@@ -193,6 +212,7 @@
                 <p>Hugging Face, <a href="https://huggingface.co/learn/agents-course/en/unit2/smolagents/introduction">Introduction to smolagents</a> (Unit 2.1 introduction only).</p>
                 <p>Peng &amp; Zhang, <a href="https://ai-for-urban-planning.github.io/AAAI25-workshop/assets/slides/zhangm_austin.utexas.edu%20AI4UP2025ZhangMingEscooterSafetyTopicModeling.pdf#page=8">Mining E-Scooter Safety Policies and Plans</a> (slides 8, 11 and 16). Check an AI answer against the policy text.</p>
               </div>
+              <p class="guest-lecture"><b>Guest lecture:</b> To be announced</p>
             </td>
           </tr>
         </tbody>
@@ -208,7 +228,7 @@
             <td class="date"><time datetime="2027-03-18">Thu Mar 18</time></td>
             <td>
               <strong>Urban Change, Spatial Targeting &amp; Resource Allocation</strong>
-              Group neighborhoods by how they change over time. Compare where needs are greatest with where funding goes.
+              Use clustering to study neighborhood change. Map vulnerability and use weighted overlays in multi-criteria decision analysis (MCDA) to compare priorities. Explore environmental justice by asking who receives funding and whose needs go unmet.
               <ul class="labs">
                 <li><span>SBE AI Studio</span> – Mapping Neighborhood Change in NYC</li>
                 <li><span>SBE AI Studio</span> – Mapping Vulnerability and Prioritizing Visits in California</li>
@@ -218,41 +238,54 @@
                 <p>Delmelle &amp; Delmelle (2025), <a href="https://openjournals.wu.ac.at/ojs/index.php/region/article/download/566/516">Sequence Analysis of Neighborhood Racial and Ethnic Changes: The Case of New York City 1980–2020</a>.</p>
                 <p>Batlle et al. (2024), <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11463276/">US federal resource allocations are inconsistent with concentrations of energy poverty</a>. Read the abstract, introduction and Figure 1 with its caption only.</p>
               </div>
+              <p class="guest-lecture"><b>Guest lecture:</b> To be announced</p>
             </td>
           </tr>
           <tr id="week-9">
             <th scope="row">Week 9</th>
             <td class="date"><time datetime="2027-03-25">Thu Mar 25</time></td>
             <td>
-              <strong>Predicting Cities: Spatial &amp; Temporal Machine Learning</strong>
-              Forecast how many trips will start at each station in the next hour. Test your predictions on later dates.
+              <strong>Urban Forecasting Across Space &amp; Time</strong>
+              Use time-series data to forecast hourly bike departures. Test forecasts on later dates, map errors by station and consider whose travel needs trip records miss.
               <ul class="labs">
                 <li><span>SBE AI Studio</span> – Forecasting NYC Citi Bike Departures</li>
               </ul>
+              <p class="guest-lecture"><b>Guest lecture:</b> To be announced</p>
             </td>
           </tr>
           <tr id="week-10">
             <th scope="row">Week 10</th>
             <td class="date"><time datetime="2027-04-01">Thu Apr 1</time></td>
             <td>
-              <strong>Digital Twins for the Built Environment</strong>
-              Compare a 3D model with a digital twin. Trace how a new sensor reading updates the right room.
+              <strong>Digital Twins, Privacy &amp; Data Governance</strong>
+              Trace how sensor readings keep a digital twin in sync with a building. Explore federated data spaces: what can a campus share with city planners, what might hourly energy totals reveal about occupants, and who can revoke access?
               <ul class="labs">
                 <li><span>SBE AI Studio</span> – Mapping Buildings in 3D: Manhattan and Tucson</li>
                 <li><span>SBE AI Studio</span> – Urban Heat and Spatial Inequality in Philadelphia</li>
               </ul>
+              <div class="reading">
+                <b>Optional learning · MIT</b>
+                <p><a href="https://learn.mit.edu/courses/course-v1:MITxT+11.S198x">Cybersecurity for Critical Urban Infrastructure</a>. Free to audit. No certificate required.</p>
+              </div>
+              <p class="guest-lecture"><b>Guest lecture:</b> To be announced</p>
             </td>
           </tr>
           <tr id="week-11">
             <th scope="row">Week 11</th>
             <td class="date"><time datetime="2027-04-08">Thu Apr 8</time></td>
             <td>
-              <strong>Misinformation, Deceptive Visualizations &amp; Spurious Correlations</strong>
-              Plot datasets with nearly identical statistics. Check how a chart or a change in map boundaries can mislead.
+              <strong>Misinformation, Data Visualization &amp; Critical Thinking</strong>
+              Recognize misleading visualizations, distinguish correlation from causation and identify statistical fallacies and unsupported AI-generated claims.
               <ul class="labs">
                 <li><span>SBE AI Studio</span> – Exploring the Datasaurus in Plotly</li>
                 <li><span>SBE AI Studio</span> – Seven Bus Stops, Different Boundaries <em>(review)</em></li>
               </ul>
+              <div class="reading">
+                <b>Required reading</b>
+                <p>Robert Matthews (2000), <a href="https://doi.org/10.1111/1467-9639.00013">Storks Deliver Babies (p = 0.008)</a>. The original study compares the number of breeding pairs of storks with the number of babies born each year in 17 European countries.</p>
+                <p>Arya McCarthy, <a href="https://aryamccarthy.github.io/matthews2000storks/">A short explanation of <cite>Storks Deliver Babies</cite></a>. Why doesn’t this correlation show that storks cause births?</p>
+              </div>
+              <p class="guest-lecture"><b>Guest lecture:</b> To be announced</p>
             </td>
           </tr>
         </tbody>
@@ -262,8 +295,8 @@
             <th scope="row">Week 12</th>
             <td class="date"><time datetime="2027-04-15">Thu Apr 15</time></td>
             <td>
-              <strong>Investigate: Data &amp; Research Questions</strong>
-              Refine your question, check the public data and document any records you change or exclude.
+              <strong>Investigate: Research Questions &amp; Data</strong>
+              Refine your sustainability question. Examine who or what your public data leave out and document why you change or exclude records.
             </td>
           </tr>
           <tr id="week-13">
@@ -271,23 +304,23 @@
             <td class="date"><time datetime="2027-04-22">Thu Apr 22</time></td>
             <td>
               <strong>Analyze: Methods, Comparisons &amp; Verification</strong>
-              Compare two approaches on the same cases. Test an assumption and explain where the results differ.
+              Compare two methods on the same cases. Change one assumption, check how the results shift and verify a finding independently.
             </td>
           </tr>
           <tr id="week-14">
             <th scope="row">Week 14</th>
             <td class="date"><time datetime="2027-04-29">Thu Apr 29</time></td>
             <td>
-              <strong>Communicate: Findings &amp; Recommendations</strong>
-              Show what the evidence supports, who can act on it and what they should verify first.
+              <strong>Communicate: Responsible AI &amp; Reproducible Research</strong>
+              Explain your findings, limitations and recommendation. Write an AI Use Statement and ask someone else to reproduce your analysis before you publish it.
             </td>
           </tr>
           <tr id="week-15">
             <th scope="row">Week 15</th>
             <td class="date"><time datetime="2027-05-05">Wed May 5</time></td>
             <td>
-              <strong>Student Project Showcase</strong>
-              Present your findings and show how someone else can check your work.
+              <strong>Sustainability Data Hackathon Showcase</strong>
+              Present your findings in a 9–10 minute recording. Use your interactive project website to show the evidence behind your recommendation.
             </td>
           </tr>
           <tr class="recess">
@@ -308,7 +341,7 @@
       </article>
       <article class="project">
         <h3>Student showcase</h3>
-        <p>Present your findings and demonstrate your prototype. Only approved work appears in the showcase.</p>
+        <p>Walk viewers through your findings in a recorded presentation. Show how your maps and charts support your recommendation. Only approved work appears in the showcase.</p>
       </article>
     </section>
     <section id="resources" aria-labelledby="resources-title">
