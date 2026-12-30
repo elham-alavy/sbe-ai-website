@@ -84,6 +84,10 @@ section > p:last-child, article > p:last-child { margin-bottom: 0; }
 .guest-lecture { color: var(--muted); }
 .guest-lecture b { display: inline; }
 .reading p { margin: 0; }
+.bonus-reading summary { color: var(--link); cursor: pointer; }
+.bonus-reading summary:hover, .bonus-reading summary:focus-visible { text-decoration: underline; }
+.bonus-reading details > p { margin-top: .5rem; }
+.bonus-reading img { display: block; width: 100%; height: auto; margin: .75rem 0; }
 .schedule a { text-decoration-thickness: 1px; }
 .schedule a:hover { text-decoration-thickness: 2px; }
 .project + .project { margin-top: 1.4rem; }
