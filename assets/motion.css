@@ -1,0 +1,83 @@
+/* The photo and its vector overlay always share one crop. */
+.masthead {
+  position: relative;
+  isolation: isolate;
+  background: #081c36;
+}
+.city {
+  position: absolute;
+  inset: 0;
+  container-type: size;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: -1;
+}
+.city-frame {
+  position: absolute;
+  width: max(100cqw, 250.0631cqh);
+  aspect-ratio: 1983 / 793;
+  left: 50%;
+  top: 68%;
+  translate: -50% -68%;
+  transform-origin: 79% 64%;
+}
+.city-frame img, .traces, .city::after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.city::after {
+  content: "";
+  background: linear-gradient(90deg, rgba(4,17,36,.89), rgba(4,17,36,.66) 36%, rgba(4,17,36,.1) 72%, transparent),
+              linear-gradient(0deg, rgba(4,17,36,.65), transparent 25%, transparent 78%, rgba(4,17,36,.27));
+}
+.masthead-inner {
+  width: min(82rem, 86%);
+  min-height: clamp(34rem, 43vw, 47rem);
+  padding-block: 2.1rem 3.5rem;
+}
+.masthead-top { margin-bottom: auto; }
+.kicker { padding-top: 3.5rem; }
+.masthead h1 {
+  font-size: clamp(2.5rem, 4.45vw, 4.8rem);
+  max-width: 12.35em;
+  letter-spacing: -.043em;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+@media (min-width: 46.01rem) {
+  .masthead h1 span { display: block; }
+}
+.byline { margin-bottom: auto; font-size: clamp(1.08rem, 1.35vw, 1.35rem); }
+.epigraph {
+  color: #e0f3ef;
+  font: italic clamp(1rem, 1.36vw, 1.25rem)/1.35 Georgia, serif;
+  margin: 0;
+}
+.traces { stroke-linecap: round; stroke-linejoin: round; }
+.facade, .lines, .lights { opacity: 0; }
+.glazing { fill: url(#glass); }
+.linework, .mullions { stroke: #c2f4ff; stroke-width: 1.75; }
+.mullions { stroke-width: 1; }
+@media (max-width: 69rem) {
+  .city-frame { left: 72%; translate: -72% -68%; }
+  .masthead h1 { font-size: 4.9vw; }
+  .city::after { background: linear-gradient(90deg, rgba(2,13,32,.94), rgba(4,20,38,.65) 46%, transparent 85%), linear-gradient(0deg,rgba(0,12,24,.6),transparent 28%); }
+}
+@media (max-width: 46rem) {
+  .masthead-inner { width: calc(100% - 2.5rem); min-height: 39rem; padding: 1.3rem 0 18rem; justify-content: start; }
+  .masthead-top { margin: 0 0 2.3rem; }
+  .kicker { font-size: .81rem; padding-top: 0; }
+  .masthead h1 { font-size: clamp(2rem, 8.65vw, 2.8rem); line-height: 1.08; margin-bottom: 1rem; text-wrap: balance; }
+  .byline { font-size: 1.03rem; }
+  .city-frame { left: 91%; translate: -91% -100%; top: 100%; width: max(100cqw, 72.5rem); }
+  .city::after { background: linear-gradient(to top, rgba(4,19,38,.95), rgba(4,19,38,.12) 6rem, transparent 11rem, rgba(4,19,38,.68) 18rem, #061c38 26rem); }
+}
+@media (max-width: 33rem) {
+  .masthead-top { column-gap: .65rem; }
+  .epigraph { font-size: clamp(.92rem, 4.2vw, 1rem); }
+  .epigraph span { display: block; }
+  .github-label { display: none; }
+  .github-link { padding-inline: .5rem; }
+}

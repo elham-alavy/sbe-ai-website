@@ -34,12 +34,10 @@ a:focus-visible { outline: 3px solid #b77621; outline-offset: 4px; }
 }
 .masthead-inner { width: min(64rem, calc(100% - 3rem)); padding-block: 1.5rem 4.2rem; min-height: 32rem; display: flex; flex-direction: column; justify-content: center; }
 .masthead-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem 1.5rem; margin-bottom: 3rem; }
-.studio-mark { color: #f5f7fa; font-size: .78rem; letter-spacing: .145em; font-weight: 650; text-decoration: none; }
-.studio-mark span { color: #a8c6d5; }
 .github-link { color: #f5f7fa; text-decoration: none; padding: .35rem .7rem; border: 1px solid #a5b7c7; border-radius: 3px; font-size: .8rem; transition: background .2s; background: rgba(8, 26, 44, .4); }
 .masthead a:hover { color: white; }
 .github-link:hover { background: #435360; }
-.github-link span { margin-left: .3rem; }
+.github-link span[aria-hidden] { margin-left: .3rem; }
 .kicker { color: #e0e9ef; font-size: .97rem; margin: 0 0 1rem; }
 h1 { max-width: 58rem; font-size: clamp(2.4rem, 4.9vw, 4.25rem); line-height: 1.12; letter-spacing: -.035em; margin: 0 0 1.5rem; font-weight: 700; text-wrap: balance; text-shadow: 0 2px 18px rgba(0, 12, 25, .35); }
 .byline { margin: 0; color: #f5f7fa; font-size: clamp(1.15rem, 2vw, 1.5rem); }
@@ -58,7 +56,6 @@ section > p:last-child, article > p:last-child { margin-bottom: 0; }
 .course-details { display: grid; grid-template-columns: 8rem 1fr; gap: .5rem 1rem; margin: 0; }
 .course-details dt { font-weight: bold; color: var(--ink); }
 .course-details dd { margin: 0; }
-.schedule-quote { margin: 0 0 1rem; color: var(--studio); font-style: italic; text-wrap: balance; }
 .schedule { width: 100%; border-collapse: collapse; text-align: left; font-size: 1rem; line-height: 1.5; }
 .schedule caption { text-align: left; padding: 0 0 1rem; color: var(--muted); font-style: italic; }
 .schedule th, .schedule td { padding: .88rem 1rem; vertical-align: top; border-bottom: 1px solid var(--rule); }

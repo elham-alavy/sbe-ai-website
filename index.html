@@ -8,17 +8,57 @@
   <title>SBE × AI Studio | Course overview</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/course.css">
+  <link rel="stylesheet" href="assets/motion.css">
+  <script defer src="assets/banner.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="masthead">
+    <div class="city" aria-hidden="true">
+      <div class="city-frame">
+        <img src="assets/urban-intelligence.webp" width="1983" height="793" fetchpriority="high" alt="">
+        <svg class="traces" viewBox="0 0 1983 793" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="flare">
+              <stop stop-color="#fff"/>
+              <stop offset=".08" stop-color="#c2ffff"/>
+              <stop offset=".25" stop-color="#8ae9ff" stop-opacity=".5"/>
+              <stop offset="1" stop-color="#60d1ff" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="glass" x1="0" y1="0" x2="0.15" y2="1">
+              <stop stop-color="#87ebff" stop-opacity=".31"/>
+              <stop offset="1" stop-color="#2797bf" stop-opacity=".02"/>
+            </linearGradient>
+            <g id="node">
+              <circle r="33" fill="url(#flare)"/>
+              <circle r="3" fill="white"/>
+            </g>
+          </defs>
+          <g class="facade">
+            <path class="glazing" d="M1246 515 1907 560 1907 722 1246 646Z"/>
+            <g class="linework">
+              <path pathLength="1" d="M1566 506 1246 502 1246 646 1907 722 1907 539 1566 512"/>
+              <path pathLength="1" d="M1246 502 1907 539 1907 559 1246 515Z"/>
+              <path pathLength="1" d="M1247 578 1907 634 M1247 591 1907 650"/>
+              <path pathLength="1" d="M1338 523V658 M1465 530V671 M1514 534V677 M1755 550V705 M1800 552V710"/>
+              <path pathLength="1" d="M1338 523 1465 531 1465 671 1338 657Z M1514 534 1755 550 1755 704 1514 676Z"/>
+              <path pathLength="1" d="M1246 502 1360 481 1896 511 1907 539 M1360 481V465L1431 456 1592 464 1592 478 1706 484 1706 498"/>
+              <path pathLength="1" d="M1666 489V463L1823 470 1862 488V510 M1666 463 1706 455 1858 461 1862 488"/>
+            </g>
+            <path class="mullions" d="M1354 529V653 M1372 530V656 M1391 531V659 M1409 531V660 M1428 534V661 M1447 535V664 M1537 543V676 M1561 544V680 M1585 545V683 M1609 547V685 M1633 549V686 M1657 550V689 M1681 551V692 M1705 553V694 M1729 555V696"/>
+          </g>
+          <g class="lines"></g>
+          <g class="lights"></g>
+        </svg>
+      </div>
+    </div>
     <div class="container masthead-inner">
       <div class="masthead-top">
-        <a class="studio-mark" href="./" aria-label="SBE AI Studio home">SBE <span>×</span> AI STUDIO</a>
-        <a class="github-link" href="https://github.com/elham-alavy/sbe-ai-website">View on GitHub <span aria-hidden="true">↗</span></a>
+        <blockquote class="epigraph">In God we trust. <span>All others must bring data.</span></blockquote>
+        <a class="github-link" href="https://github.com/elham-alavy/sbe-ai-website"><span class="github-label">View on </span>GitHub <span aria-hidden="true">↗</span></a>
       </div>
       <p class="kicker">University of Arizona · Course development draft</p>
-      <h1>Data, AI, and Digital Twins for the Sustainable Built Environment</h1>
+      <h1>Data, AI, and Digital Twins <span>for the Sustainable</span> Built Environment</h1>
       <p class="byline">Instructor: <strong>Elham Alavy</strong></p>
     </div>
   </header>
@@ -57,7 +97,6 @@
       </dl>
     </section>
     <section id="schedule" aria-labelledby="schedule-title">
-      <blockquote class="schedule-quote">In God we trust. All others must bring data.</blockquote>
       <h2 id="schedule-title">Schedule</h2>
       <table class="schedule" aria-labelledby="schedule-title">
         <caption>Spring 2027 · Dates show when each topic starts. The schedule may change.</caption>
