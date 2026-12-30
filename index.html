@@ -20,13 +20,13 @@
       <p class="kicker">University of Arizona · Course development draft</p>
       <h1>Data, AI, and Digital Twins for the Sustainable Built Environment</h1>
       <p class="byline">Instructor: <strong>Elham Alavy</strong></p>
-      <p class="masthead-meta">Project-based course</p>
     </div>
   </header>
   <nav class="section-nav" aria-label="Page sections">
     <div class="container nav-inner">
-      <a href="#overview">Overview</a>
-      <a href="#schedule">Course outline</a>
+      <a href="#overview">Introduction</a>
+      <a href="#details">Course details</a>
+      <a href="#schedule">Schedule</a>
       <a href="#projects">Projects</a>
       <a href="#resources">Resources</a>
       <a href="#memory">Course memory</a>
@@ -34,77 +34,290 @@
   </nav>
   <main id="main" class="container">
     <section id="overview" aria-labelledby="overview-title">
-      <h2 id="overview-title">Course overview</h2>
-      <p>This course examines how data, artificial intelligence (AI), and digital twin (DT) systems can be used to evaluate and improve the performance of buildings, campuses, and urban systems during operation. Students investigate how weather, occupancy, controls, maintenance, and human behavior affect energy use, carbon emissions, comfort, health, resilience, and equity.</p>
-      <p>Through lectures, workshops, case studies, and project-based learning, students explore sensing technologies, data integration, spatial and statistical analysis, machine learning (ML), and generative and agentic AI. They evaluate evidence, test analytical results, and use their findings to inform sustainability decisions.</p>
+      <h2 id="overview-title">Introduction</h2>
+      <p>How can we identify neighborhoods most vulnerable to extreme heat? Where should limited resources go first? Can AI help us make better decisions about buildings and cities?</p>
+      <p>In this studio, you’ll learn to turn sustainability questions into data-driven investigations. Using Python, spatial analysis, machine learning and generative AI, you’ll explore real-world challenges across buildings, campuses and communities.</p>
+      <p>You’ll investigate how AI agents use tools, how digital twins connect physical environments with data, and how to recognize when models and visualizations can mislead.</p>
+      <p>Through hands-on labs and a Sustainability Data Hackathon, you’ll develop and communicate evidence-based recommendations for a problem you care about.</p>
       <blockquote class="course-thought">Design sets the prompt. Operation reveals the answer.</blockquote>
-      <p>No prior coding experience is required. Familiarity with sustainability and energy concepts is helpful.</p>
+    </section>
+    <section id="details" aria-labelledby="details-title">
+      <h2 id="details-title">Course details</h2>
+      <dl class="course-details">
+        <dt>Instructor</dt>
+        <dd>Elham Alavy</dd>
+        <dt>Format</dt>
+        <dd>Lectures, workshops, case studies and project work</dd>
+        <dt>Workload</dt>
+        <dd>About 8 hours per week</dd>
+        <dt>Prerequisites</dt>
+        <dd>No coding experience required. Familiarity with sustainability, urban resilience, carbon emissions, and energy use is helpful but not required.</dd>
+      </dl>
     </section>
     <section id="schedule" aria-labelledby="schedule-title">
-      <h2 id="schedule-title">Course outline</h2>
-      <p>The planned sequence connects operational questions, measured evidence, analytical methods, and practical interventions.</p>
-      <article class="prep">
-        <h3>Preparation Camp</h3>
-        <p>A common foundation in sustainability, operational performance, data concepts, and the course computing environment.</p>
-      </article>
-      <div class="stream">
-        <h3><span class="stream-no">01</span> Operational Foundations</h3>
-        <ol class="session-list">
-          <li>The Sustainable Built Environment as an Operational System</li>
-          <li>Sensing Buildings, Campuses, and Urban Environments</li>
-          <li>Digital Twins for Sustainable Action</li>
-          <li>From Raw Data to Operational Information</li>
-        </ol>
-      </div>
-      <div class="stream">
-        <h3><span class="stream-no">02</span> Data, ML, and AI for Operational Intelligence</h3>
-        <ol class="session-list" start="5">
-          <li>Where Things Happen: Spatial Intelligence for Building and Campus Operations</li>
-          <li>What Can the Data Support? Statistics, Uncertainty, and Bias</li>
-          <li>Machine Learning for Built-Environment Operations</li>
-          <li>Generative and Agentic AI for Building and Campus Systems</li>
-        </ol>
-      </div>
-      <div class="stream">
-        <h3><span class="stream-no">03</span> Campus Sustainability Data Hackathon</h3>
-        <ol class="session-list" start="9">
-          <li>Frame and Explore</li>
-          <li>Analyze, Challenge, and Test</li>
-          <li>Decide, Visualize, and Communicate</li>
-        </ol>
-      </div>
-      <div class="stream">
-        <h3><span class="stream-no">04</span> Campus Digital Twin Studio</h3>
-        <ol class="session-list" start="12">
-          <li>Build and Connect the Campus Digital Twin</li>
-          <li>From Twin to Decision: Scenarios and Sustainable Interventions</li>
-          <li>Measure, Verify, and Govern</li>
-          <li>Open Ground: Demonstration and Handover</li>
-        </ol>
-      </div>
+      <h2 id="schedule-title">Schedule</h2>
+      <table class="schedule" aria-labelledby="schedule-title">
+        <caption>Spring 2027 · Dates show when each topic starts. The schedule may change.</caption>
+        <thead>
+          <tr><th scope="col">Week</th><th scope="col">Date</th><th scope="col">Topic, labs &amp; readings</th></tr>
+        </thead>
+        <tbody>
+          <tr id="week-0">
+            <th scope="row">Week 0</th>
+            <td class="date"><time datetime="2027-01-14">Thu Jan 14</time></td>
+            <td>
+              <strong>Data, AI &amp; Digital Twins in the Built Environment</strong>
+              Follow a classroom sensor reading from the room to a digital twin. Set up GitHub and Google Colab.
+              <ul class="labs">
+                <li><span>SBE AI Studio</span> – Pip’s First Day in Colab</li>
+              </ul>
+            </td>
+          </tr>
+          <tr class="recess">
+            <td colspan="3"><time datetime="2027-01-18">Mon Jan 18</time> · Martin Luther King Jr. Day · <b>No class</b></td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr><th class="schedule-group" scope="rowgroup" colspan="3">Computational &amp; Data Foundations</th></tr>
+          <tr id="week-1">
+            <th scope="row">Week 1</th>
+            <td class="date"><time datetime="2027-01-21">Thu Jan 21</time></td>
+            <td>
+              <strong>Computational Thinking &amp; Python Fundamentals</strong>
+              Write a Python function that handles a missing building score without counting it as zero.
+              <ul class="labs">
+                <li><span>SBE AI Studio</span> – Seattle Building Energy Scores in Python</li>
+              </ul>
+              <div class="reading">
+                <b>Required reading</b>
+                <p>Jeannette M. Wing, <a href="https://www.cs.cmu.edu/~15110-s13/Wing06-ct.pdf">Computational Thinking</a>.</p>
+                <p>Ali Almossawi, <a href="https://bookofbadchoices.com/index.html#page/10">Bad Choices</a> (preface only).</p>
+              </div>
+            </td>
+          </tr>
+          <tr id="week-2">
+            <th scope="row">Week 2</th>
+            <td class="date"><time datetime="2027-01-28">Thu Jan 28</time></td>
+            <td>
+              <strong>Working with Real-World Data</strong>
+              Decide which records to fix, flag or keep. Check how missing scores affect a comparison.
+              <ul class="labs">
+                <li><span>SBE AI Studio</span> – Auditing 100 Seattle Energy Records</li>
+                <li><span>SBE AI Studio</span> – What Counts as a Building in NYC? <em>(optional)</em></li>
+              </ul>
+              <div class="reading">
+                <b>Required reading</b>
+                <p>Seattle cleaning notes, sections 1–2: what the data measure and how to check quality. Source: <a href="https://data.seattle.gov/d/teqw-tu6e">Seattle building energy records</a>.</p>
+              </div>
+            </td>
+          </tr>
+          <tr id="week-3">
+            <th scope="row">Week 3</th>
+            <td class="date"><time datetime="2027-02-04">Thu Feb 4</time></td>
+            <td>
+              <strong>Spatial Data &amp; GIS Fundamentals</strong>
+              Use locations and distances to find the nearest hospital, even when it lies across a county line.
+              <ul class="labs">
+                <li><span>SBE AI Studio</span> – Hospital Access in Pennsylvania</li>
+                <li><span>SBE AI Studio</span> – Seven Bus Stops, Different Boundaries</li>
+              </ul>
+              <div class="reading">
+                <b>Required reading</b>
+                <p>Tucson field observations: compare surface and air temperatures at the first two stops. Source: <a href="https://assets.tucsonaz.gov/share/bcc/40222.pdf#page=2">Sun Tran’s Heat Resiliency Pilot Project</a> (p. 2).</p>
+              </div>
+            </td>
+          </tr>
+          <tr id="week-4">
+            <th scope="row">Week 4</th>
+            <td class="date"><time datetime="2027-02-11">Thu Feb 11</time></td>
+            <td>
+              <strong>Data, Algorithms &amp; Public Decisions</strong>
+              Examine who a decision rule might overlook and how much uncertainty an estimate carries.
+              <ul class="labs">
+                <li><span>SBE AI Studio</span> – Comparing Income Estimates in Pennsylvania</li>
+              </ul>
+              <div class="reading">
+                <b>Required reading</b>
+                <p>Reporting estimates together: read the income estimates for Adams, Allegheny and Armstrong counties. Source: <a href="https://api.census.gov/data/2022/acs/acs5/groups/B19013.html">Census ACS table B19013 definitions</a>.</p>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+        <tbody class="studio">
+          <tr><th class="schedule-group" scope="rowgroup" colspan="3">Machine Learning &amp; AI Systems</th></tr>
+          <tr id="week-5">
+            <th scope="row">Week 5</th>
+            <td class="date"><time datetime="2027-02-18">Thu Feb 18</time></td>
+            <td>
+              <strong>From Data to Interactive Products</strong>
+              Join records, check what the join leaves out and choose a map or chart that fits the question.
+              <ul class="labs">
+                <li><span>SBE AI Studio</span> – NYC Short-Term Rental Dashboard</li>
+                <li><span>SBE AI Studio</span> – Mapping Energy Burden in North Carolina</li>
+              </ul>
+              <div class="reading">
+                <b>Required reading</b>
+                <p>Urban Institute, <cite>Do No Harm Guide</cite>: <a href="https://www.urban.org/sites/default/files/publication/104296/do-no-harm-guide.pdf#page=11">The Data Behind the Viz</a> (pp. 11–12) and <a href="https://www.urban.org/sites/default/files/publication/104296/do-no-harm-guide.pdf#page=25">Embracing Context and Complexity</a> (p. 25).</p>
+              </div>
+            </td>
+          </tr>
+          <tr id="week-6">
+            <th scope="row">Week 6</th>
+            <td class="date"><time datetime="2027-02-25">Thu Feb 25</time></td>
+            <td>
+              <strong>Machine Learning, Model Evaluation &amp; Trust</strong>
+              Compare a model with a simple baseline. Look for groups where the model makes more mistakes.
+              <ul class="labs">
+                <li><span>SBE AI Studio</span> – Predicting How Warm People Feel</li>
+                <li><span>SBE AI Studio</span> – Campus Walking Routes with OSMnx <em>(optional)</em></li>
+              </ul>
+              <div class="reading">
+                <b>Required reading</b>
+                <p>Ben Recht, <a href="https://www.argmin.net/p/the-quantification-trap">The Quantification Trap</a>. What does a single performance measure leave out?</p>
+              </div>
+            </td>
+          </tr>
+          <tr id="week-7">
+            <th scope="row">Week 7</th>
+            <td class="date"><time datetime="2027-03-04">Thu Mar 4</time></td>
+            <td>
+              <strong>AI Agents: Architecture, Tools &amp; Applications</strong>
+              Trace how an agent chooses a tool, checks the result and asks for permission before acting.
+              <ul class="labs">
+                <li><span>SBE AI Studio</span> – An AI Agent for NYC Rental Registrations</li>
+                <li><span>SBE AI Studio</span> – Editing a Visualization with AI <em>(optional browser lab by Sam Pottinger)</em></li>
+              </ul>
+              <p class="certificate"><b>Required certificate</b> Sign in to Hugging Face, complete <a href="https://huggingface.co/learn/agents-course/en/unit1/what-are-agents">Agents Course, Unit 1</a> and score at least 80% on the <a href="https://huggingface.co/learn/agents-course/en/unit1/final-quiz">final quiz</a>. <a href="https://huggingface.co/learn/agents-course/en/unit1/get-your-certificate">Download your Unit 1 certificate</a> and upload it to D2L before class.</p>
+              <div class="reading">
+                <b>Required reading</b>
+                <p>Hugging Face, <a href="https://huggingface.co/learn/agents-course/en/unit2/smolagents/introduction">Introduction to smolagents</a> (Unit 2.1 introduction only).</p>
+                <p>Peng &amp; Zhang, <a href="https://ai-for-urban-planning.github.io/AAAI25-workshop/assets/slides/zhangm_austin.utexas.edu%20AI4UP2025ZhangMingEscooterSafetyTopicModeling.pdf#page=8">Mining E-Scooter Safety Policies and Plans</a> (slides 8, 11 and 16). Check an AI answer against the policy text.</p>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr class="recess">
+            <td colspan="3"><time datetime="2027-03-06">Mar 6</time>–<time datetime="2027-03-14">14</time> · Spring break · <b>No class on Thu Mar 11</b></td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr><th class="schedule-group" scope="rowgroup" colspan="3">Urban &amp; Environmental Intelligence</th></tr>
+          <tr id="week-8">
+            <th scope="row">Week 8</th>
+            <td class="date"><time datetime="2027-03-18">Thu Mar 18</time></td>
+            <td>
+              <strong>Urban Change, Spatial Targeting &amp; Resource Allocation</strong>
+              Group neighborhoods by how they change over time. Compare where needs are greatest with where funding goes.
+              <ul class="labs">
+                <li><span>SBE AI Studio</span> – Mapping Neighborhood Change in NYC</li>
+                <li><span>SBE AI Studio</span> – Mapping Vulnerability and Prioritizing Visits in California</li>
+              </ul>
+              <div class="reading">
+                <b>Required reading</b>
+                <p>Delmelle &amp; Delmelle (2025), <a href="https://openjournals.wu.ac.at/ojs/index.php/region/article/download/566/516">Sequence Analysis of Neighborhood Racial and Ethnic Changes: The Case of New York City 1980–2020</a>.</p>
+                <p>Batlle et al. (2024), <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11463276/">US federal resource allocations are inconsistent with concentrations of energy poverty</a>. Read the abstract, introduction and Figure 1 with its caption only.</p>
+              </div>
+            </td>
+          </tr>
+          <tr id="week-9">
+            <th scope="row">Week 9</th>
+            <td class="date"><time datetime="2027-03-25">Thu Mar 25</time></td>
+            <td>
+              <strong>Predicting Cities: Spatial &amp; Temporal Machine Learning</strong>
+              Forecast how many trips will start at each station in the next hour. Test your predictions on later dates.
+              <ul class="labs">
+                <li><span>SBE AI Studio</span> – Forecasting NYC Citi Bike Departures</li>
+              </ul>
+            </td>
+          </tr>
+          <tr id="week-10">
+            <th scope="row">Week 10</th>
+            <td class="date"><time datetime="2027-04-01">Thu Apr 1</time></td>
+            <td>
+              <strong>Digital Twins for the Built Environment</strong>
+              Compare a 3D model with a digital twin. Trace how a new sensor reading updates the right room.
+              <ul class="labs">
+                <li><span>SBE AI Studio</span> – Mapping Buildings in 3D: Manhattan and Tucson</li>
+                <li><span>SBE AI Studio</span> – Urban Heat and Spatial Inequality in Philadelphia</li>
+              </ul>
+            </td>
+          </tr>
+          <tr id="week-11">
+            <th scope="row">Week 11</th>
+            <td class="date"><time datetime="2027-04-08">Thu Apr 8</time></td>
+            <td>
+              <strong>Misinformation, Deceptive Visualizations &amp; Spurious Correlations</strong>
+              Plot datasets with nearly identical statistics. Check how a chart or a change in map boundaries can mislead.
+              <ul class="labs">
+                <li><span>SBE AI Studio</span> – Exploring the Datasaurus in Plotly</li>
+                <li><span>SBE AI Studio</span> – Seven Bus Stops, Different Boundaries <em>(review)</em></li>
+              </ul>
+            </td>
+          </tr>
+        </tbody>
+        <tbody class="studio">
+          <tr><th class="schedule-group" scope="rowgroup" colspan="3">Sustainability Data Hackathon &amp; Showcase (proposed)</th></tr>
+          <tr id="week-12">
+            <th scope="row">Week 12</th>
+            <td class="date"><time datetime="2027-04-15">Thu Apr 15</time></td>
+            <td>
+              <strong>Investigate: Data &amp; Research Questions</strong>
+              Refine your question, check the public data and document any records you change or exclude.
+            </td>
+          </tr>
+          <tr id="week-13">
+            <th scope="row">Week 13</th>
+            <td class="date"><time datetime="2027-04-22">Thu Apr 22</time></td>
+            <td>
+              <strong>Analyze: Methods, Comparisons &amp; Verification</strong>
+              Compare two approaches on the same cases. Test an assumption and explain where the results differ.
+            </td>
+          </tr>
+          <tr id="week-14">
+            <th scope="row">Week 14</th>
+            <td class="date"><time datetime="2027-04-29">Thu Apr 29</time></td>
+            <td>
+              <strong>Communicate: Findings &amp; Recommendations</strong>
+              Show what the evidence supports, who can act on it and what they should verify first.
+            </td>
+          </tr>
+          <tr id="week-15">
+            <th scope="row">Week 15</th>
+            <td class="date"><time datetime="2027-05-05">Wed May 5</time></td>
+            <td>
+              <strong>Student Project Showcase</strong>
+              Present your findings and show how someone else can check your work.
+            </td>
+          </tr>
+          <tr class="recess">
+            <td colspan="3"><time datetime="2027-05-06">Thu May 6</time> · Reading Day · <b>No classes or finals</b></td>
+          </tr>
+        </tbody>
+      </table>
     </section>
     <section id="projects" aria-labelledby="projects-title">
       <h2 id="projects-title">Course projects</h2>
       <article class="project">
-        <h3>Campus Digital Twin Studio <small>Semester-long project</small></h3>
-        <p>Starting early in the semester, the class develops a shared digital twin prototype around a hyperlocal campus sustainability question. The project connects spatial, historical, environmental, and operational evidence to explore decisions and test proposed interventions.</p>
+        <h3>Campus Digital Twin Studio <small>Proposed semester-long project</small></h3>
+        <p>The proposed studio brings together maps, past records and current measurements in a shared prototype. The class would use it to test a change on campus.</p>
       </article>
       <article class="project">
         <h3>Campus Sustainability Data Hackathon <small>Three sessions</small></h3>
-        <p>Students investigate a real operational question using large and heterogeneous datasets. Potential campus partnerships may provide data; documented open datasets will serve as alternatives if necessary.</p>
+        <p>Use approved public data to investigate a question about sustainability on campus or in a community you know. Compare two approaches, explain where your analysis falls short and present a recommendation.</p>
       </article>
       <article class="project">
         <h3>Student showcase</h3>
-        <p>Students demonstrate their findings and prototypes, with selected approved work eligible for a course showcase.</p>
+        <p>Present your findings and demonstrate your prototype. Only approved work appears in the showcase.</p>
       </article>
     </section>
     <section id="resources" aria-labelledby="resources-title">
       <h2 id="resources-title">Learning resources</h2>
-      <p>Readings, lab instructions, datasets, assignments, and approved AI and digital twin platforms will be made available through the course learning environment. Materials and access arrangements will be confirmed before the course begins.</p>
+      <p>The schedule links to public readings and the required certificate. Look in the course learning environment for class notes, labs, datasets and assignments.</p>
     </section>
     <section id="memory" aria-labelledby="memory-title">
       <h2 id="memory-title">Course memory</h2>
-      <p>A place for each cohort to leave behind selected questions, discoveries, reflections, and lessons for the next. Only approved materials will become part of this evolving archive.</p>
+      <p>Each class can leave the next one a question to explore, a finding to build on or a lesson from a test that failed. Only approved work goes into this archive.</p>
     </section>
     <aside class="draft-note" aria-label="Development status">
       <strong>Course development draft.</strong> The course title, session sequence, platforms, datasets, administrative details, and partnerships remain subject to confirmation.
