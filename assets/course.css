@@ -90,6 +90,7 @@ section > p:last-child, article > p:last-child { margin-bottom: 0; }
 .schedule .milestone-row .date { font-size: .87rem; line-height: 1.5; }
 .milestone-row time span { display: block; }
 .milestone-row time span:first-child { font-weight: 600; color: var(--group); }
+.milestone-row .launch-label { white-space: normal; }
 .schedule .project-intro b { color: var(--studio); text-wrap: balance; }
 .schedule b.hackathon-due { display: flex; align-items: flex-start; }
 .hackathon-due .hackathon-mark { width: 1.5em; height: auto; flex-shrink: 0; margin-right: .4rem; color: var(--studio); }
