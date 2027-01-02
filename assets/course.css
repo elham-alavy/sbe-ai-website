@@ -81,7 +81,7 @@ section > p:last-child, article > p:last-child { margin-bottom: 0; }
 .labs span, .schedule b { font: 600 .87rem/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif; }
 .labs span { white-space: nowrap; color: var(--studio); }
 .schedule b { display: block; color: var(--group); margin-bottom: .1rem; }
-.schedule .hackathon-intro b { color: var(--studio); text-wrap: balance; }
+.schedule .project-intro b { color: var(--studio); text-wrap: balance; }
 .guest-lecture { color: var(--muted); }
 .guest-lecture b { display: inline; }
 .reading p { margin: 0; }
