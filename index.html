@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#24313c">
   <title>SBE × AI Studio | Course overview</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/course.css?v=4">
+  <link rel="stylesheet" href="assets/course.css?v=5">
   <link rel="stylesheet" href="assets/motion.css?v=2">
   <script defer src="assets/banner.js?v=2"></script>
 </head>
@@ -249,8 +249,8 @@
         </tbody>
         <tbody>
           <tr><th class="schedule-group" scope="rowgroup" colspan="3">Urban &amp; Environmental Intelligence</th></tr>
-          <tr id="week-8">
-            <th scope="row">Week 8</th>
+          <tr id="week-8" class="has-deadline">
+            <th scope="row" rowspan="2" id="week-8-label">Week 8</th>
             <td class="date"><time datetime="2027-03-18">Thu Mar 18</time></td>
             <td>
               <strong>Urban Change, Spatial Targeting &amp; Resource Allocation</strong>
@@ -275,9 +275,16 @@
                 </details>
               </div>
               <p class="guest-lecture"><b>Guest lecture:</b> To be announced</p>
+            </td>
+          </tr>
+          <tr class="deadline-row">
+            <td class="date" headers="week-8-label">
+              <time datetime="2027-03-24T23:59:00-07:00"><span>Wed Mar 24</span> <span>11:59 PM</span> <span>Arizona time</span></time>
+            </td>
+            <td headers="week-8-label">
               <p class="reading">
-                <b><span aria-hidden="true">✦</span> Hackathon: project approval request due<br><time datetime="2027-03-24T23:59:00-07:00">Wednesday, March 24 at 11:59 PM (Arizona time)</time></b>
-                Email your topic, public dataset and research question. Send one email per project and copy your teammates. Wait for written approval before starting the full analysis.
+                <b><span aria-hidden="true">✦</span> Hackathon: project approval request due</b>
+                Review the Hackathon guide. Email your topic, public dataset and research question. Send one email per project and copy your teammates. Wait for written approval before starting the full analysis.
               </p>
             </td>
           </tr>
@@ -285,7 +292,7 @@
             <th scope="row">Week 9</th>
             <td class="date"><time datetime="2027-03-25">Thu Mar 25</time></td>
             <td>
-              <strong>Urban Forecasting Across Space &amp; Time</strong>
+              <strong>Forecasting Across Space &amp; Time</strong>
               Forecast hourly bike departures, test your predictions on later dates and map errors by station. Whose travel needs do trip records miss? Then use CU-BEMS data to forecast how much electricity the air conditioners in one Bangkok office zone use each hour. Adjust the alert threshold. Which hours would you investigate, and what would you check before calling it a fault?
               <ul class="labs">
                 <li><span>SBE AI Studio</span> – Lab 09A: Predicting NYC Citi Bike Departures</li>
@@ -326,8 +333,8 @@
               <p class="reading"><b><span aria-hidden="true">✦</span> Hackathon: results and visualization</b>Use your maps and charts to explain the difference between the two options. Show one place or group where the overall pattern breaks down.</p>
             </td>
           </tr>
-          <tr id="week-11">
-            <th scope="row">Week 11</th>
+          <tr id="week-11" class="has-deadline">
+            <th scope="row" rowspan="2" id="week-11-label">Week 11</th>
             <td class="date"><time datetime="2027-04-08">Thu Apr 8</time></td>
             <td>
               <strong>Misinformation, Data Visualization &amp; Critical Thinking</strong>
@@ -342,6 +349,13 @@
                 <p>Arya McCarthy, <a href="https://aryamccarthy.github.io/matthews2000storks/">A short explanation of <cite>Storks Deliver Babies</cite></a>. Why doesn’t this correlation show that storks cause births?</p>
               </div>
               <p class="guest-lecture"><b>Guest lecture:</b> To be announced</p>
+            </td>
+          </tr>
+          <tr class="deadline-row">
+            <td class="date" headers="week-11-label">
+              <time datetime="2027-04-14T23:59:00-07:00"><span>Wed Apr 14</span> <span>11:59 PM</span> <span>Arizona time</span></time>
+            </td>
+            <td headers="week-11-label">
               <p class="reading">
                 <b class="hackathon-due">
                   <!-- Lucide CalendarClock · ISC license: assets/calendar-clock-license.txt -->
@@ -349,7 +363,7 @@
                     <path d="M16 14v2.2l1.6 1M16 2v4M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5M3 10h5M8 2v4"/>
                     <circle cx="16" cy="16" r="6"/>
                   </svg>
-                  <span>Hackathon: final submission due<br><time datetime="2027-04-14T23:59:00-07:00">Wednesday, April 14 at 11:59 PM (Arizona time)</time></span>
+                  <span>Hackathon: final submission due</span>
                 </b>Submit your report ZIP, website and repository links, and recording in D2L.
               </p>
             </td>
