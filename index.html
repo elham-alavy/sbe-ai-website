@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#24313c">
   <title>SBE × AI Studio | Course overview</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/course.css">
+  <link rel="stylesheet" href="assets/course.css?v=3">
   <link rel="stylesheet" href="assets/motion.css?v=2">
   <script defer src="assets/banner.js?v=2"></script>
 </head>
@@ -252,7 +252,7 @@
             <td>
               <strong>Urban Change, Spatial Targeting &amp; Resource Allocation</strong>
               Use clustering to study neighborhood change. Map vulnerability and use weighted overlays in multi-criteria decision analysis (MCDA) to compare priorities. Explore environmental justice by asking who receives funding and whose needs go unmet.
-              <p class="reading"><b>Hackathon: topic and data approval</b>Choose a public dataset and a question it can answer. Email your topic, dataset and research question for written approval before starting the full analysis.</p>
+              <p class="reading"><b><span aria-hidden="true">✦</span> Hackathon: topic and data approval</b>Choose a public dataset and a question it can answer. Email your topic, dataset and research question for written approval before starting the full analysis.</p>
               <ul class="labs">
                 <li><span>SBE AI Studio</span> – Mapping Neighborhood Change in NYC</li>
                 <li><span>SBE AI Studio</span> – Mapping Vulnerability and Prioritizing Visits in California</li>
@@ -281,7 +281,7 @@
             <td>
               <strong>Urban Forecasting Across Space &amp; Time</strong>
               Use time-series data to forecast hourly bike departures. Test forecasts on later dates, map errors by station and consider whose travel needs trip records miss.
-              <p class="reading"><b>Hackathon: analysis and validation</b>Compare your method with a baseline on the same cases. Check one result independently and test what changes when you vary one assumption.</p>
+              <p class="reading"><b><span aria-hidden="true">✦</span> Hackathon: analysis and validation</b>Compare your method with a baseline on the same cases. Check one result independently and test what changes when you vary one assumption.</p>
               <ul class="labs">
                 <li><span>SBE AI Studio</span> – Forecasting NYC Citi Bike Departures</li>
               </ul>
@@ -304,7 +304,15 @@
             <td>
               <strong>Digital Twins Across Spatial Scales: Data Privacy &amp; Governance</strong>
               When a fan stops, which rooms should staff check? Follow a sensor reading into a building’s digital twin. Decide how to share building totals with city planners through a federated data space while keeping room logs private. Can a model match annual heat use but miss the peak? Check the timing and size of the peak, then compare two upgrade plans on the same budget.
-              <p class="reading"><b>Hackathon: results and visualization</b>Use your maps and charts to explain the difference between the two options. Show one place or group where the overall pattern breaks down.</p>
+              <p class="reading"><b><span aria-hidden="true">✦</span> Hackathon: results and visualization</b>Use your maps and charts to explain the difference between the two options. Show one place or group where the overall pattern breaks down.</p>
+              <details class="reading visualization-checklist" id="visualization-checklist">
+                <summary>Visualization checklist</summary>
+                <label><input type="checkbox">Name the place, date and data source. Label the axes or legend with units.</label>
+                <label><input type="checkbox">Use the same scale for both options. Keep color ranges fixed as the map changes.</label>
+                <label><input type="checkbox">Show missing values separately from zero. Use labels or patterns as well as color.</label>
+                <label><input type="checkbox">Open each HTML file on its own. Try the controls and check one displayed value against your data.</label>
+                <label><input type="checkbox">Write a caption with the main finding. Point out one exception or limit. A difference alone cannot tell you what caused it.</label>
+              </details>
               <ul class="labs">
                 <li><span>SBE AI Studio</span> – Mapping Buildings in 3D: Manhattan and Tucson</li>
                 <li><span>SBE AI Studio</span> – Urban Heat and Spatial Inequality in Philadelphia</li>
@@ -325,7 +333,7 @@
             <td>
               <strong>Misinformation, Data Visualization &amp; Critical Thinking</strong>
               Recognize misleading visualizations, distinguish correlation from causation and identify statistical fallacies and unsupported AI-generated claims.
-              <p class="reading"><b>Hackathon: final review and recording</b>Check your claims, test the published site and finish your report. Record your 9–10 minute presentation. Submit everything in D2L by the start of Week 12 (April 15).</p>
+              <p class="reading"><b class="hackathon-due"><img class="hackathon-mark" src="assets/student-trophy.png" width="40" height="40" alt=""><span>Hackathon due at the end of this week<br><time datetime="2027-04-11T12:00:00-07:00">Sunday, April 11 at 12:00 PM (noon, Arizona time)</time></span></b>Submit your report ZIP, website and repository links, and recording in D2L.</p>
               <ul class="labs">
                 <li><span>SBE AI Studio</span> – Exploring the Datasaurus in Plotly</li>
                 <li><span>SBE AI Studio</span> – Seven Bus Stops, Different Boundaries <em>(review)</em></li>
@@ -346,14 +354,17 @@
             <td class="date"><time datetime="2027-04-15">Thu Apr 15</time></td>
             <td>
               <strong>Design Your Digital Twin</strong>
-              <p class="reading"><b>Hackathon due at the start of Week 12</b>Submit your report ZIP, website and repository links, and recording in D2L.</p>
               <div class="reading project-intro">
                 <b><span aria-hidden="true">✦</span> Digital Twin Studio — Start Designing</b>
                 <p><em>What if you could test a change before making it in the real world?</em></p>
                 <p>Think of a room, a building, a campus or a neighborhood. What would you like to understand about how it works? What would you measure, and how would your digital twin respond as new data arrive?</p>
                 <p>Choose a change you’d like to test. Explore what might happen and how your findings could inform a real decision.</p>
-                <p>You’re welcome to build on your Hackathon topic or explore something entirely new.</p>
+                <p>You can continue with a topic you’ve studied or explore something new.</p>
               </div>
+              <ul class="labs">
+                <li><span>12A</span> – What Exactly Are We Twinning? Use room bookings and sensor readings to help a student find a place to study at CAPLA.</li>
+                <li><span>12B</span> – Design Your Digital Twin. Sketch a one-page blueprint showing which records you need and what new observation would change your decision.</li>
+              </ul>
             </td>
           </tr>
           <tr id="week-13">
@@ -389,17 +400,17 @@
     <section id="projects" aria-labelledby="projects-title">
       <h2 id="projects-title">Course projects</h2>
       <article class="project" id="hackathon">
-        <h3>Campus Sustainability Data Hackathon <small>Project 1 · Opens March 4 (Week 7) · Due April 15 at the start of Week 12</small></h3>
+        <h3>Campus Sustainability Data Hackathon <small>Project 1 · Opens March 4 (Week 7) · Due Sunday, April 11 at 12:00 PM (noon, Arizona time), Week 11</small></h3>
         <p>Use approved public data to investigate a sustainability question on campus or in a community you know. Compare two approaches, explain where your analysis falls short and recommend an action. Finish the report and recording in Week 11.</p>
         <p>Submit your Word report ZIP, live GitHub Pages link, repository link and 9–10 minute recording in D2L. Everyone on the team speaks in the recording.</p>
       </article>
       <article class="project" id="twin-studio">
         <h3>Digital Twin Studio <small>Project 2 · Weeks 12–14 · Starts April 15</small></h3>
-        <p>Design a digital twin, connect observations to your prototype and test a change before recommending it. <strong>Continuing your Hackathon topic is optional.</strong> You can reuse suitable public data or start with a different question and dataset.</p>
+        <p>Design a digital twin, connect observations to your prototype and test a change before recommending it. You can reuse suitable public data from a previous project or start with a different question and dataset.</p>
       </article>
       <article class="project">
         <h3>Digital Twin Showcase <small>Week 15 · Wednesday, May 5</small></h3>
-        <p>Present your digital twin and explain what you learned from testing it. You won’t present the Hackathon again. Share only approved work publicly.</p>
+        <p>Present your digital twin and explain what you learned from testing it. Share only approved work publicly.</p>
       </article>
     </section>
     <section id="resources" aria-labelledby="resources-title">
