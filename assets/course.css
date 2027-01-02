@@ -83,7 +83,7 @@ section > p:last-child, article > p:last-child { margin-bottom: 0; }
 .schedule b { display: block; color: var(--group); margin-bottom: .1rem; }
 .schedule .project-intro b { color: var(--studio); text-wrap: balance; }
 .schedule b.hackathon-due { display: flex; align-items: center; margin-bottom: .32rem; }
-.hackathon-due .hackathon-mark { width: 2.55rem; height: auto; flex-shrink: 0; margin-right: .52rem; }
+.hackathon-due .hackathon-mark { width: 1.85rem; height: auto; flex-shrink: 0; margin-right: .52rem; color: var(--studio); }
 .guest-lecture { color: var(--muted); }
 .guest-lecture b { display: inline; }
 .reading p { margin: 0; }
