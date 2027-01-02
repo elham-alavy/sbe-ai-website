@@ -68,29 +68,28 @@ section > p:last-child, article > p:last-child { margin-bottom: 0; }
 .schedule strong { display: block; font-size: 1.09rem; color: var(--ink); margin-bottom: .15rem; text-wrap: pretty; }
 .schedule .schedule-group { padding-block: .65rem; background: var(--group); color: white; font-size: 1.1rem; border-bottom: 0; }
 .studio .schedule-group { background: var(--studio); }
-.studio { background: #f5faf8; }
-.schedule tr[id], .schedule .deadline-row { scroll-margin-top: 1rem; transition: background-color .16s ease; }
+.schedule { --row-hover: #e5f1f8; --row-accent: var(--link); --row-ink: #173f60; }
+.studio { background: #f5faf8; --row-hover: #daefe9; --row-accent: var(--studio); --row-ink: #104a43; }
+.schedule tr[id], .schedule .milestone-row { scroll-margin-top: 1rem; transition: background-color .16s ease; }
 .schedule th[scope="row"] { transition: color .16s ease, box-shadow .16s ease; }
 .schedule tr[id]:is(:hover, :focus-within),
-.schedule .has-deadline:is(:hover, :focus-within) + .deadline-row,
-.schedule .has-deadline:has(+ .deadline-row:hover),
-.schedule .deadline-row:hover { background-color: #e5f1f8; }
+.schedule .has-milestone:is(:hover, :focus-within) + .milestone-row,
+.schedule .has-milestone:has(+ .milestone-row:hover),
+.schedule .milestone-row:hover { background-color: var(--row-hover); }
 .schedule tr[id]:is(:hover, :focus-within) th,
-.schedule .has-deadline:has(+ .deadline-row:hover) th { color: #173f60; box-shadow: inset 3px 0 var(--link); }
-.schedule .studio tr[id]:is(:hover, :focus-within) { background-color: #daefe9; }
-.schedule .studio tr:is(:hover, :focus-within) th[scope="row"] { color: #104a43; box-shadow: inset 3px 0 var(--studio); }
+.schedule .has-milestone:has(+ .milestone-row:hover) th { color: var(--row-ink); box-shadow: inset 3px 0 var(--row-accent); }
 .labs, .reading, .certificate, .guest-lecture { margin: .65rem 0 0; font-size: .96rem; }
 .labs { padding: 0; list-style: none; }
 .labs li + li, .reading p + p { margin-top: .25rem; }
 .labs span, .schedule b { font: 600 .87rem/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif; }
 .labs span { white-space: nowrap; color: var(--studio); }
 .schedule b { display: block; color: var(--group); margin-bottom: .1rem; }
-.schedule .has-deadline td { border-bottom: 0; padding-bottom: 0; }
-.schedule .deadline-row td { padding-top: .65rem; }
-.deadline-row .reading { margin: 0; }
-.deadline-row time { display: block; font-size: .87rem; line-height: 1.5; }
-.deadline-row time span { display: block; }
-.deadline-row time span:first-child { font-weight: 600; color: var(--group); }
+.schedule .has-milestone td { border-bottom: 0; padding-bottom: 0; }
+.schedule .milestone-row td { padding-top: .65rem; }
+.milestone-row .reading { margin: 0; }
+.schedule .milestone-row .date { font-size: .87rem; line-height: 1.5; }
+.milestone-row time span { display: block; }
+.milestone-row time span:first-child { font-weight: 600; color: var(--group); }
 .schedule .project-intro b { color: var(--studio); text-wrap: balance; }
 .schedule b.hackathon-due { display: flex; align-items: flex-start; }
 .hackathon-due .hackathon-mark { width: 1.5em; height: auto; flex-shrink: 0; margin-right: .4rem; color: var(--studio); }
@@ -125,17 +124,16 @@ footer { border-top: 1px solid var(--rule); background: #eceeef; color: var(--mu
   .schedule tr[id] { display: grid; grid-template-columns: auto 1fr; }
   .schedule th[scope="row"], .schedule .date { width: auto; padding: .7rem .5rem 0; border-bottom: none; font-size: .9rem; }
   .schedule .date { text-align: right; }
-  .schedule .deadline-row { display: grid; }
-  .schedule .deadline-row .date { text-align: left; }
-  .deadline-row time span { display: inline; }
-  .deadline-row time span:first-child { margin-right: .4rem; }
-  .schedule .deadline-row td:last-child { padding-top: .15rem; }
-  .schedule .has-deadline:is(:hover, :focus-within) + .deadline-row,
-  .schedule .has-deadline:has(+ .deadline-row:hover) td:last-child,
-  .schedule .deadline-row:hover { box-shadow: inset 3px 0 var(--link); }
+  .schedule .milestone-row { display: grid; }
+  .schedule .milestone-row .date { text-align: left; }
+  .milestone-row time span { display: inline; }
+  .milestone-row time span:first-child { margin-right: .4rem; }
+  .schedule .milestone-row td:last-child { padding-top: .15rem; }
+  .schedule .has-milestone:is(:hover, :focus-within) + .milestone-row,
+  .schedule .has-milestone:has(+ .milestone-row:hover) td:last-child,
+  .schedule .milestone-row:hover,
+  .schedule tr[id]:is(:hover, :focus-within) td:last-child { box-shadow: inset 3px 0 var(--row-accent); }
   .schedule tr[id] td:last-child { grid-column: 1 / -1; padding-top: .25rem; }
-  .schedule tr[id]:is(:hover, :focus-within) td:last-child { box-shadow: inset 3px 0 var(--link); }
-  .schedule .studio tr[id]:is(:hover, :focus-within) td:last-child { box-shadow: inset 3px 0 var(--studio); }
   .schedule .schedule-group { font-size: 1.04rem; padding-inline: .75rem; }
   .schedule strong { font-size: 1.03rem; }
 }
