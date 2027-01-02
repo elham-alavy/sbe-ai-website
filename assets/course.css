@@ -84,10 +84,6 @@ section > p:last-child, article > p:last-child { margin-bottom: 0; }
 .schedule .project-intro b { color: var(--studio); text-wrap: balance; }
 .schedule b.hackathon-due { display: flex; align-items: center; margin-bottom: .32rem; }
 .hackathon-due .hackathon-mark { width: 2.55rem; height: auto; flex-shrink: 0; margin-right: .52rem; }
-.visualization-checklist summary { color: var(--link); cursor: pointer; }
-.visualization-checklist summary:is(:hover, :focus-visible) { text-decoration: underline; }
-.visualization-checklist label { display: flex; gap: .45rem; cursor: pointer; margin-top: .45rem; }
-.visualization-checklist input { flex: none; margin: .32em 0 0; align-self: flex-start; accent-color: var(--studio); }
 .guest-lecture { color: var(--muted); }
 .guest-lecture b { display: inline; }
 .reading p { margin: 0; }
